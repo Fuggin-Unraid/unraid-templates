@@ -31,7 +31,7 @@
   <!-- Must point at the raw URL of THIS exact file, on the live branch: CA re-reads
        it to pick up template updates, so unlike the icon it is deliberately not pinned.
        This is the CA-submitted copy, so it points here, not at the app repo. -->
-  <TemplateURL>https://raw.githubusercontent.com/FugginOld/unraid-templates/main/templates/topographer.xml</TemplateURL>
+  <TemplateURL>https://raw.githubusercontent.com/Fuggin-Unraid/unraid-templates/main/templates/topographer.xml</TemplateURL>
   <ReadMe>https://raw.githubusercontent.com/FugginOld/topographer/main/README.md</ReadMe>
   <!-- Pinned to the commit that added the icon, not to main: CA caches icons, and a
        content-addressed URL can never change or 404 under it. Re-pin only if the

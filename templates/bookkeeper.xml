@@ -11,8 +11,8 @@
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/FugginOld/bookkeeper/issues</Support>
-  <Project>https://github.com/FugginOld/bookkeeper</Project>
+  <Support>https://github.com/Fuggin-Unraid/bookkeeper/issues</Support>
+  <Project>https://github.com/Fuggin-Unraid/bookkeeper</Project>
   <Overview>
     Book Keeper is a self-hosted tracker for the books you own and read. Scan a barcode or
     search Open Library, keep bookmarks, mark books finished, follow series and export to CSV.
@@ -26,10 +26,10 @@
   </Overview>
   <Category>MediaApp:Books Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/FugginOld/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
-  <ReadMe>https://raw.githubusercontent.com/FugginOld/bookkeeper/main/README.md</ReadMe>
+  <TemplateURL>https://raw.githubusercontent.com/Fuggin-Unraid/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/main/README.md</ReadMe>
   <!-- Pinned to a commit so the URL never changes under CA's icon cache. -->
-  <Icon>https://raw.githubusercontent.com/FugginOld/bookkeeper/afecf40ec7ad76ad6cf348f170b7bc66c108b88d/app/static/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/afecf40ec7ad76ad6cf348f170b7bc66c108b88d/app/static/icon-512.png</Icon>
   <ExtraSearchTerms>book books library reading isbn barcode scanner bookmark series openlibrary</ExtraSearchTerms>
   <Requires/>
   <License>MIT</License>

@@ -11,16 +11,16 @@ notifications, and follow the score from a Dashboard tile (Unraid 7.2+).
 Needs no credentials and changes nothing on the machines it checks.
   </Overview>
 
-  <PluginURL>https://raw.githubusercontent.com/FugginOld/Unraid-pqcheck/main/pqcheck.plg</PluginURL>
+  <PluginURL>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-pqcheck/main/pqcheck.plg</PluginURL>
   <PluginAuthor>FugginOld</PluginAuthor>
 
-  <Support>https://github.com/FugginOld/Unraid-pqcheck/issues</Support>
-  <Project>https://github.com/FugginOld/Unraid-pqcheck</Project>
-  <ReadMe>https://raw.githubusercontent.com/FugginOld/Unraid-pqcheck/main/README.md</ReadMe>
+  <Support>https://github.com/Fuggin-Unraid/Unraid-pqcheck/issues</Support>
+  <Project>https://github.com/Fuggin-Unraid/Unraid-pqcheck</Project>
+  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-pqcheck/main/README.md</ReadMe>
 
   <Category>Security: Tools:System</Category>
   <Beta>true</Beta>
   <License>MIT</License>
 
-  <Icon>https://raw.githubusercontent.com/FugginOld/Unraid-pqcheck/main/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-pqcheck/main/icon.png</Icon>
 </Plugin>
