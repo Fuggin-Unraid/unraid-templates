@@ -17,16 +17,16 @@ storcli must be installed for SAS3/3.5 cards; lsiutil is bundled for SAS2.
 Originally created by DevlinDelFuego; lsiutil by Thomas Lovell.
   </Overview>
 
-  <PluginURL>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-HBAviewer/main/hbaviewer.plg</PluginURL>
+  <PluginURL>https://raw.githubusercontent.com/FugginOld-Unraid/Unraid-HBAviewer/main/hbaviewer.plg</PluginURL>
   <PluginAuthor>FugginOld</PluginAuthor>
 
-  <Support>https://github.com/Fuggin-Unraid/Unraid-HBAviewer/issues</Support>
-  <Project>https://github.com/Fuggin-Unraid/Unraid-HBAviewer</Project>
-  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-HBAviewer/main/README.md</ReadMe>
+  <Support>https://github.com/FugginOld-Unraid/Unraid-HBAviewer/issues</Support>
+  <Project>https://github.com/FugginOld-Unraid/Unraid-HBAviewer</Project>
+  <ReadMe>https://raw.githubusercontent.com/FugginOld-Unraid/Unraid-HBAviewer/main/README.md</ReadMe>
 
   <Category>Tools:System</Category>
   <Beta>false</Beta>
   <License>MIT</License>
 
-  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-HBAviewer/main/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/FugginOld-Unraid/Unraid-HBAviewer/main/icon.png</Icon>
 </Plugin>

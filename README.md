@@ -12,11 +12,11 @@ Unraid Community Applications template repository for [@FugginOld](https://githu
 
 ## Contents
 
-- `templates/bookkeeper.xml` — [bookkeeper](https://github.com/Fuggin-Unraid/bookkeeper)
-- `templates/topographer.xml` — [topographer](https://github.com/FugginOld/topographer)
-- `plugins/hbaviewer.xml` — [Unraid-HBAviewer](https://github.com/Fuggin-Unraid/Unraid-HBAviewer)
-- `plugins/pqcheck.xml` — [Unraid-pqcheck](https://github.com/Fuggin-Unraid/Unraid-pqcheck)
-- `plugins/unraid-balance.xml` — [Unraid-Rebalance](https://github.com/Fuggin-Unraid/Unraid-Rebalance)
+- `templates/bookkeeper.xml` — [bookkeeper](https://github.com/FugginOld-Unraid/bookkeeper)
+- `templates/topographer.xml` — [topographer](https://github.com/FugginOld-Unraid/topographer)
+- `plugins/Unraid-HBAviewer.xml` — [Unraid-HBAviewer](https://github.com/FugginOld-Unraid/Unraid-HBAviewer)
+- `plugins/Unraid-pqcheck.xml` — [Unraid-pqcheck](https://github.com/FugginOld-Unraid/Unraid-pqcheck)
+- `plugins/Unraid-Rebalance.xml` — [Unraid-Rebalance](https://github.com/FugginOld-Unraid/Unraid-Rebalance)
 
 ## Adding an app
 
