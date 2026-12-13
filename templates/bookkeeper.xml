@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>bookkeeper</Name>
-  <Repository>ghcr.io/fugginold/bookkeeper:latest</Repository>
-  <Registry>https://github.com/FugginOld/bookkeeper/pkgs/container/bookkeeper</Registry>
+  <Repository>ghcr.io/fuggin-unraid/bookkeeper:latest</Repository>
+  <Registry>https://github.com/orgs/Fuggin-Unraid/packages/container/package/bookkeeper</Registry>
   <Branch>
     <Tag>latest</Tag>
     <TagDescription>Latest release</TagDescription>
