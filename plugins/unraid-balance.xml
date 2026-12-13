@@ -18,16 +18,16 @@ speed and ETA, each disk against its target, the queue, recent moves and the log
 pause, stop and abort controls.
   </Overview>
 
-  <PluginURL>https://raw.githubusercontent.com/FugginOld/Unraid-Rebalance/main/rebalance.plg</PluginURL>
+  <PluginURL>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-Rebalance/main/rebalance.plg</PluginURL>
   <PluginAuthor>FugginOld</PluginAuthor>
 
-  <Support>https://github.com/FugginOld/Unraid-Rebalance/issues</Support>
-  <Project>https://github.com/FugginOld/Unraid-Rebalance</Project>
-  <ReadMe>https://raw.githubusercontent.com/FugginOld/Unraid-Rebalance/main/README.md</ReadMe>
+  <Support>https://github.com/Fuggin-Unraid/Unraid-Rebalance/issues</Support>
+  <Project>https://github.com/Fuggin-Unraid/Unraid-Rebalance</Project>
+  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-Rebalance/main/README.md</ReadMe>
 
   <Category>Tools:System</Category>
   <Beta>true</Beta>
   <License>MIT</License>
 
-  <Icon>https://raw.githubusercontent.com/FugginOld/Unraid-Rebalance/main/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/Unraid-Rebalance/main/icon.png</Icon>
 </Plugin>
